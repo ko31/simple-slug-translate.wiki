@@ -1,2 +1,0 @@
-* Documentation(en)
-* Documentation(ja)
