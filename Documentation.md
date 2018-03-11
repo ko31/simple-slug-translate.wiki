@@ -1,3 +1,12 @@
+## Table of Contents
+
+* [Registering Language Translator](#registering-language-translator)
+  * [About Language Translator](#about-language-translator)
+  * [Registration](#registration)
+* [Installation](#installation)
+  * [Installation Instructions](#installation-instructions)
+  * [Usage](#usage)
+
 ## Registering Language Translator
 
 ### About Language Translator
