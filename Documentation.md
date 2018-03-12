@@ -1,3 +1,7 @@
+This is a document for using WordPress plugin "Simple Slug Translate".
+
+* [Simple Slug Translate — WordPress Plugins](https://wordpress.org/plugins/simple-slug-translate/)
+
 ## Table of Contents
 
 * [Registering Language Translator](#registering-language-translator)
