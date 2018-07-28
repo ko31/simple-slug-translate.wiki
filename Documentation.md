@@ -19,9 +19,9 @@ Simple Slug Translate can translate the post, page, category and taxonomy slugs 
 
 The translation engine is powered by [Watson Language Translator](https://www.ibm.com/watson/services/language-translator/).
 
-You need to apply for an [IBM Cloud Lite](https://www.ibm.com/cloud/lite-account) account and get your own username and password of Watson Language Translator. For free plan, you can translate up to 1,000,000 characters per month.
+You need to apply for an [IBM Cloud Lite](https://www.ibm.com/cloud/lite-account) account and get your own API key of Watson Language Translator. For free plan, you can translate up to 1,000,000 characters per month.
 
-This plugin uses the username and password to query the translation engine. The username and password are not used except for query!
+This plugin uses the API key to query the translation engine. The API key are not used except for query!
 
 ### Registration
 
@@ -36,23 +36,13 @@ This plugin uses the username and password to query the translation engine. The 
 1. Enter your email address and password and login.
 ![setup_05](https://user-images.githubusercontent.com/84167/37237288-cd2b6d8c-2454-11e8-9da8-0462b4605531.png)
 1. Click **Catalog**.
-![setup_06](https://user-images.githubusercontent.com/84167/37237845-1d9d589a-245d-11e8-97de-e55af2c20bd7.png)
-1. Click **Watson**.
-![setup_07](https://user-images.githubusercontent.com/84167/37237290-cd76ded4-2454-11e8-8321-841b48324863.png)
-1. Click **Language Translator**.
-![setup_08](https://user-images.githubusercontent.com/84167/37237291-cd9ed1be-2454-11e8-802b-0dca346ed672.png)
+![setup_06](https://user-images.githubusercontent.com/84167/43360655-b622f3b2-92f4-11e8-8af1-f1e0a47c1110.png)
+1. Click **Language Translator** in the catalog.
+![setup_08](https://user-images.githubusercontent.com/84167/43360660-be07b3a6-92f4-11e8-9f80-2b2da53a1407.png)
 1. Select **Lite** plan, click **Create**. Note: If you want unlimited, please select other plan.
-![setup_10](https://user-images.githubusercontent.com/84167/37237293-ce3c0916-2454-11e8-8c40-11e5114f1e28.png)
-1. Click **Service credentials**.
-![setup_11](https://user-images.githubusercontent.com/84167/37237294-ce7bd74e-2454-11e8-8acd-ad8ce4a6e67f.png)
-1. Click **New credential**.
-![setup_12](https://user-images.githubusercontent.com/84167/37237295-cea34522-2454-11e8-8de4-2fcd71b6a933.png)
-1. Enter your credential name. For example: `simple_slug_translate`. Click **Add**.
-![setup_13](https://user-images.githubusercontent.com/84167/37237296-cecc901c-2454-11e8-8382-fd3ab4b5477f.png)
-1. Click **View credentials**.
-![setup_14](https://user-images.githubusercontent.com/84167/37237297-cef3dbcc-2454-11e8-96ec-5c3da979a36e.png)
-1. Please remember the displayed `username` and `password`.
-![setup_15](https://user-images.githubusercontent.com/84167/37237298-cf185aba-2454-11e8-8467-5ba898b75900.png)
+![setup_10](https://user-images.githubusercontent.com/84167/43360661-be2e2978-92f4-11e8-871b-f9f5293791f5.png)
+1. Click **View** of the created service credentials. Please remember the displayed `apikey`.
+![setup_15](https://user-images.githubusercontent.com/84167/43360662-be545922-92f4-11e8-9e6c-8f8452adb7f8.png)
 
 ## Installation
 
@@ -72,7 +62,7 @@ You can also install manually.
 ### Usage
 
 1. Navigate to the **Settings** -> **Simple Slug Translate**.
-1. Enter **Username**, **Password**, and select **Source language**. Click **Save Changes**.
-![usage_1](https://user-images.githubusercontent.com/84167/37238057-3b31a164-2461-11e8-8eeb-6909f734c182.png)
+1. Enter **Username**, **Password**, and select **Source language**(e.g.: When using Japanese `ja - Japanese`). Click **Save Changes**.
+![usage_1](https://user-images.githubusercontent.com/84167/43360684-6172a622-92f5-11e8-8960-5e1ec98b27e0.png)
 1. When you will update the post, then the post slug will be automatically translated into English. The page, category and taxonomy as well.
 ![usage_2](https://user-images.githubusercontent.com/84167/37238058-3b5679f8-2461-11e8-8db6-28f93830c692.png)
