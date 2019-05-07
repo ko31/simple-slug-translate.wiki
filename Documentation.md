@@ -65,7 +65,9 @@ You can also install manually.
 ### Usage
 
 1. Navigate to the **Settings** -> **Simple Slug Translate**.
-1. Enter **Username**, **Password**, and select **Source language**(e.g.: When using Japanese `ja - Japanese`). Click **Save Changes**.
-![usage_1](https://user-images.githubusercontent.com/84167/43360684-6172a622-92f5-11e8-8960-5e1ec98b27e0.png)
+1. Enter the **API key**, **Endpoint URL** (obtained at the time of previous registration), and select **Source language**(e.g.: When using Japanese `ja - Japanese`). Click **Save Changes**.
+![usage_1](https://user-images.githubusercontent.com/84167/57338500-8e554080-7168-11e9-8b5f-4bcc57cb3bc6.png)
+1. The settings are correct if the following message appears on the screen after saving. If you get an error message, please check the setting value of **API Key** and **Endpoint URL**.
+![usage_1](https://user-images.githubusercontent.com/84167/57338592-e8ee9c80-7168-11e9-9159-1c4fb48a1c84.png)
 1. When you will update the post, then the post slug will be automatically translated into English. The page, category and taxonomy as well.
 ![usage_2](https://user-images.githubusercontent.com/84167/37238058-3b5679f8-2461-11e8-8db6-28f93830c692.png)
