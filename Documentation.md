@@ -25,24 +25,27 @@ This plugin uses the API key to query the translation engine. The API key are no
 
 ### Registration
 
-1. Unless you already have one, go ahead and create a free IBM Cloud Lite account. Open a web browser, and visit [https://console.bluemix.net/registration/free](https://console.bluemix.net/registration/free).
-![setup_01](https://user-images.githubusercontent.com/84167/37237284-cc8d46f2-2454-11e8-8bfd-b905e67c09f4.png)
+1. Unless you already have one, go ahead and create a free IBM Cloud Lite account. Open a web browser, and visit [https://cloud.ibm.com/registration](https://cloud.ibm.com/registration).
+![setup_01](https://user-images.githubusercontent.com/84167/57338149-4c77ca80-7167-11e9-9e00-17bf0cbf91cb.png)
 1. Enter your profiles and click **Create Account**.
-![setup_02](https://user-images.githubusercontent.com/84167/37237285-ccb16348-2454-11e8-9a99-bc37d514b87c.png)
+![setup_02](https://user-images.githubusercontent.com/84167/57338150-4d106100-7167-11e9-86db-a9e285ef4cad.png)
 1. Temporary registration is completed. To complete your registration, check your email.
 ![setup_03](https://user-images.githubusercontent.com/84167/37237286-ccd8abe2-2454-11e8-91b0-1f9af3c36273.png)
 1. Click the confirmation link in your email, and your account will be activated. Click **Log in**.
-![setup_04](https://user-images.githubusercontent.com/84167/37237287-ccfecdea-2454-11e8-93a7-96a0c6032633.png)
-1. Enter your email address and password and login.
+![setup_04](https://user-images.githubusercontent.com/84167/57338151-4d106100-7167-11e9-8746-0fc6e34a1c50.png)
+1. Enter your email address and password and login. Note: You will be automatically logged in as soon as your account registration is complete.
 ![setup_05](https://user-images.githubusercontent.com/84167/37237288-cd2b6d8c-2454-11e8-9da8-0462b4605531.png)
 1. Click **Catalog**.
-![setup_06](https://user-images.githubusercontent.com/84167/43360655-b622f3b2-92f4-11e8-8af1-f1e0a47c1110.png)
+![setup_06](https://user-images.githubusercontent.com/84167/57338152-4d106100-7167-11e9-99d2-efc238951cb9.png)
 1. Click **Language Translator** in the catalog.
-![setup_08](https://user-images.githubusercontent.com/84167/43360660-be07b3a6-92f4-11e8-9f80-2b2da53a1407.png)
-1. Select **Lite** plan, click **Create**. Note: If you want unlimited, please select other plan.
+![setup_08](https://user-images.githubusercontent.com/84167/57338154-4d106100-7167-11e9-9b26-cbb5a317a8b2.png)
+1. Choose a location **Dallas** (other than Dallas), select **Lite** plan, click **Create**. Note: If you want unlimited, please select other plan.
+![setup_09](https://user-images.githubusercontent.com/84167/57338155-4da8f780-7167-11e9-91c6-34e915b149e9.png)
 ![setup_10](https://user-images.githubusercontent.com/84167/43360661-be2e2978-92f4-11e8-871b-f9f5293791f5.png)
-1. Click **View** of the created service credentials. Please remember the displayed `apikey`.
-![setup_15](https://user-images.githubusercontent.com/84167/43360662-be545922-92f4-11e8-9e6c-8f8452adb7f8.png)
+1. Click **Manage**.
+![setup_11](https://user-images.githubusercontent.com/84167/57338156-4da8f780-7167-11e9-9105-256449040996.png)
+1. Make a note of the value by clicking the Copy `API Key` and `URL` button for the credential. Used for plug-in settings described later.
+![setup_15](https://user-images.githubusercontent.com/84167/57338157-4da8f780-7167-11e9-90cd-774b418a79f9.png)
 
 ## Installation
 
